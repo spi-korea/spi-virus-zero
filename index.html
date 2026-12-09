@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0B1F3A">
+<meta name="description" content="SPi VIRUS ZERO 전국총판. 무필터 방사형 이온 공기살균기 벽걸이 SP-KRV10(30평형) · 포터블 SP-PA4. 리스 월 99,900원, B2G 특허수의계약 상담.">
+<title>SPi VIRUS ZERO 전국총판</title>
+<style>
+:root{
+  --bg:#F8FAFC; --surface:#FFFFFF; --surface-2:#EEF3F9;
+  --ink:#0B1F3A; --ink-2:#324763; --muted:#5C6E86;
+  --line:#DCE5EF; --line-2:#C9D6E4;
+  --cyan:#0077FF; --cyan-ink:#0058C7; --cyan-soft:#E6F1FF;
+  --ok:#0B8A5B;
+  --hero:#071527; --hero-2:#0B1F3A; --hero-ink:#EAF2FB; --hero-muted:#A9BED6;
+  --r:18px;
+  --shadow:0 1px 2px rgba(11,31,58,.05), 0 12px 28px -22px rgba(11,31,58,.45);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#06101E; --surface:#0C1B2E; --surface-2:#0F2338;
+    --ink:#E9F1FA; --ink-2:#C6D5E7; --muted:#8FA3BC;
+    --line:#1E3550; --line-2:#27455F;
+    --cyan:#4FA8FF; --cyan-ink:#8CC6FF; --cyan-soft:#122B47;
+    --ok:#3ED59B;
+    --hero:#050D18; --hero-2:#08182B; --hero-ink:#EAF2FB; --hero-muted:#9FB6D0;
+    --shadow:0 1px 2px rgba(0,0,0,.5), 0 16px 34px -24px #000;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  font-size:16px; line-height:1.6; letter-spacing:-.01em;
+  padding-bottom:calc(86px + env(safe-area-inset-bottom));
+  -webkit-font-smoothing:antialiased;
+}
+img,video{max-width:100%;display:block}
+a{color:var(--cyan-ink);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.num{font-family:"Barlow Condensed",Pretendard,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:0}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:40;
+  background:var(--bg);
+  background:color-mix(in srgb, var(--bg) 82%, transparent);
+  -webkit-backdrop-filter:saturate(1.4) blur(14px); backdrop-filter:saturate(1.4) blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.topbar .wrap{display:flex;align-items:center;gap:10px;height:56px}
+.brand{display:flex;align-items:baseline;gap:7px;font-weight:800;letter-spacing:-.02em;color:var(--ink);font-size:16px}
+.brand em{font-style:normal;color:var(--cyan)}
+.brand small{font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.topbar .spacer{flex:1}
+.topcall{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:999px;
+  border:1px solid var(--line-2);color:var(--ink);font-size:13px;font-weight:700}
+.topcall .num{font-size:15px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;background:
+   radial-gradient(120% 80% at 50% -10%, #123760 0%, var(--hero) 58%, #050C16 100%);
+  color:var(--hero-ink);padding:26px 0 38px}
+.rings{position:absolute;left:50%;top:-120px;transform:translateX(-50%);width:760px;height:760px;pointer-events:none;opacity:.5}
+.rings i{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(120,190,255,.22)}
+.rings i:nth-child(2){inset:90px;border-color:rgba(120,190,255,.16)}
+.rings i:nth-child(3){inset:190px;border-color:rgba(120,190,255,.12)}
+.hero .wrap{position:relative}
+.pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+.pill{font-size:11.5px;font-weight:700;letter-spacing:-.005em;padding:6px 11px;border-radius:999px;
+  color:#CFE6FF;background:rgba(0,119,255,.16);border:1px solid rgba(120,190,255,.3)}
+h1{margin:0;font-size:clamp(26px,7.3vw,42px);line-height:1.3;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+h1 .hl{color:#6FBBFF}
+.hero .lead{margin:14px 0 0;color:var(--hero-muted);font-size:15px;line-height:1.65;max-width:34em}
+.player{position:relative;margin-top:22px;border-radius:16px;overflow:hidden;background:#000;
+  border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 60px -30px #000}
+.player video{width:100%;aspect-ratio:16/9;background:#000}
+.tagline{position:absolute;left:12px;top:12px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.tag{font-size:11px;font-weight:700;padding:5px 9px;border-radius:8px;background:rgba(5,13,24,.72);
+  color:#DCEBFF;border:1px solid rgba(255,255,255,.2);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.tag .dot{width:6px;height:6px;border-radius:50%;background:#FF4D4D;display:inline-block;margin-right:5px}
+.story{margin:16px 0 0;padding:16px 16px 15px;border-radius:14px;border:1px solid rgba(255,255,255,.12);
+  background:rgba(255,255,255,.045)}
+.story b{display:block;font-size:16.5px;letter-spacing:-.02em;margin-bottom:6px}
+.story p{margin:0;color:var(--hero-muted);font-size:14px;line-height:1.65}
+.story .src{display:block;margin-top:9px;font-size:11.5px;color:#7E96B2;letter-spacing:0}
+.hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:20px}
+.hero-cta .btn{padding:0 10px;font-size:14.5px;text-align:center;line-height:1.25}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 18px;
+  border-radius:14px;font-weight:800;font-size:15.5px;letter-spacing:-.02em;border:1px solid transparent;cursor:pointer;
+  font-family:inherit;transition:transform .12s ease, filter .12s ease}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--cyan);color:#fff;box-shadow:0 10px 24px -14px var(--cyan)}
+.btn-ghost{background:rgba(255,255,255,.07);color:var(--hero-ink);border-color:rgba(255,255,255,.24)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:22px;background:rgba(255,255,255,.13);
+  border:1px solid rgba(255,255,255,.13);border-radius:16px;overflow:hidden}
+.stat{background:rgba(7,21,39,.55);padding:13px 14px}
+.stat b{display:block;font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:29px;line-height:1.05;letter-spacing:.01em;color:#fff}
+.stat b small{font-size:15px;margin-left:2px;color:#9CC8FF}
+.stat span{display:block;margin-top:3px;font-size:11.5px;color:var(--hero-muted);line-height:1.35}
+
+/* ---------- sections ---------- */
+.sec{padding:42px 0 8px;scroll-margin-top:64px}
+.kicker{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--cyan-ink);text-transform:uppercase}
+h2{margin:8px 0 0;font-size:clamp(21px,5.4vw,29px);line-height:1.36;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
+.sec .sub{margin:10px 0 0;color:var(--muted);font-size:14.5px;line-height:1.65;max-width:44em}
+
+/* tabs */
+.tabs{display:flex;gap:5px;margin-top:20px;padding:5px;border-radius:14px;background:var(--surface-2);
+  overflow-x:auto;scrollbar-width:none;border:1px solid var(--line)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:1 0 auto;min-width:0;padding:11px 12px;border:0;border-radius:10px;background:transparent;
+  color:var(--muted);font-family:inherit;font-size:13.5px;font-weight:800;letter-spacing:-.02em;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(11,31,58,.12)}
+.panel{padding-top:18px}
+.panel[hidden]{display:none}
+.panel .note{margin:0 0 16px;font-size:14.5px;color:var(--ink-2);line-height:1.7}
+.panel .note strong{color:var(--ink)}
+
+/* video cards */
+.vgrid{display:grid;gap:13px}
+.split{display:grid;gap:16px;margin-top:18px}
+.vcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.vcard video{width:100%;aspect-ratio:16/9;background:#000;object-fit:cover}
+.vcard.vert video{aspect-ratio:9/16;object-fit:contain;background:#05101F}
+.vcap{padding:12px 14px 14px}
+.vcap b{display:block;font-size:14.5px;letter-spacing:-.02em;line-height:1.4}
+.vcap span{display:block;margin-top:5px;color:var(--muted);font-size:12.8px;line-height:1.55}
+
+/* delivery list */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.chip{font-size:12.5px;font-weight:600;padding:7px 11px;border-radius:9px;background:var(--surface);
+  border:1px solid var(--line);color:var(--ink-2)}
+.b2g{margin-top:16px;border-radius:16px;padding:18px;border:1px solid var(--line);
+  background:linear-gradient(180deg,var(--cyan-soft),transparent 70%),var(--surface)}
+.b2g h4{margin:0;font-size:16px;letter-spacing:-.02em}
+.b2g dl{display:grid;grid-template-columns:auto 1fr;gap:7px 12px;margin:13px 0 0;font-size:13px}
+.b2g dt{color:var(--muted);font-weight:600}
+.b2g dd{margin:0;color:var(--ink);font-weight:700}
+.b2g .num-id{font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:17px;letter-spacing:.04em}
+
+/* product */
+.prod{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:22px;
+  padding:20px;box-shadow:var(--shadow)}
+.prod + .prod{margin-top:26px}
+.prod-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.prod-head h3{margin:4px 0 0;font-size:23px;letter-spacing:-.03em;line-height:1.25}
+.model{font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:12.5px;letter-spacing:.14em;color:var(--cyan-ink);font-weight:700}
+.badge{flex:0 0 auto;font-size:11.5px;font-weight:800;padding:6px 10px;border-radius:999px;
+  background:var(--cyan-soft);color:var(--cyan-ink);border:1px solid var(--line-2);white-space:nowrap}
+.price-box{margin-top:14px;padding:14px 15px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line)}
+.price-row{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.price-row .lbl{font-size:12.5px;color:var(--muted);font-weight:700}
+.price{font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:40px;line-height:1;letter-spacing:.01em;font-weight:600}
+.price em{font-style:normal;font-family:Pretendard,sans-serif;font-size:16px;font-weight:700;margin-left:2px}
+.price-row .vat{font-size:12px;color:var(--muted)}
+.lease{margin-top:9px;padding-top:10px;border-top:1px dashed var(--line-2);font-size:13.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.lease b{font-size:15px;color:var(--ink)}
+.lease .num{font-size:19px}
+.price-note{margin-top:8px;font-size:12px;color:var(--muted)}
+
+/* light-section stat strip */
+.stats.lite{background:var(--line);border-color:var(--line);margin-top:16px}
+.stats.lite .stat{background:var(--surface)}
+.stats.lite .stat b{color:var(--ink)}
+.stats.lite .stat b small{color:var(--cyan-ink)}
+.stats.lite .stat span{color:var(--muted)}
+
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:7px;margin-top:14px}
+.shot{position:relative;padding:0;border:1px solid var(--line);border-radius:11px;overflow:hidden;background:var(--surface-2);cursor:zoom-in;aspect-ratio:3/4}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.shot:active{filter:brightness(.94)}
+.gal-hint{margin:8px 0 0;font-size:11.5px;color:var(--muted)}
+
+.spec{width:100%;border-collapse:collapse;margin-top:16px;font-size:13px}
+.spec caption{caption-side:top;text-align:left;font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--muted);padding-bottom:7px}
+.spec th{width:34%;text-align:left;font-weight:600;color:var(--muted);padding:9px 8px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.spec td{padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink-2)}
+.spec tr:last-child th,.spec tr:last-child td{border-bottom:0}
+.prod-cta{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.prod-cta .btn{flex:1 1 160px;min-height:46px;font-size:14px}
+.btn-line{background:var(--surface);color:var(--ink);border-color:var(--line-2)}
+.btn-solid{background:var(--ink);color:var(--bg)}
+
+/* certs */
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:18px}
+.cert{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.cert b{display:block;font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:32px;line-height:1.05;letter-spacing:.01em;color:var(--ink)}
+.cert b small{font-size:14px;font-weight:600;color:var(--muted);margin-left:1px}
+.cert span{display:block;margin-top:4px;font-size:12px;color:var(--muted);line-height:1.45}
+.logos{margin-top:14px;display:grid;gap:7px}
+.logo-row{display:flex;flex-wrap:wrap;gap:6px}
+.logo{font-size:11.5px;font-weight:700;padding:7px 10px;border-radius:8px;background:var(--surface);
+  border:1px solid var(--line);color:var(--ink-2)}
+.logo i{font-style:normal;color:var(--muted);font-weight:600;margin-left:5px;font-family:"Barlow Condensed",Pretendard,sans-serif;letter-spacing:.03em}
+
+/* form */
+.contact{margin-top:18px;display:grid;gap:13px}
+.callcard{display:flex;align-items:center;gap:14px;padding:16px;border-radius:18px;
+  background:var(--ink);color:var(--bg);text-decoration:none;border:1px solid var(--ink)}
+.callcard .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.12);font-size:20px}
+.callcard .txt{flex:1;min-width:0}
+.callcard .txt span{display:block;font-size:11.5px;opacity:.7;font-weight:700;letter-spacing:.04em}
+.callcard .txt b{display:block;font-family:"Barlow Condensed",Pretendard,sans-serif;font-size:26px;letter-spacing:.03em;line-height:1.15}
+.form{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.form h3{margin:0 0 4px;font-size:17px;letter-spacing:-.02em}
+.form .hint{margin:0 0 16px;font-size:12.5px;color:var(--muted)}
+.field{margin-bottom:13px}
+.field label{display:block;font-size:12.5px;font-weight:800;margin-bottom:6px;color:var(--ink-2)}
+.field label i{font-style:normal;color:var(--cyan-ink)}
+.field input,.field select,.field textarea{
+  width:100%;padding:13px 13px;border-radius:12px;border:1px solid var(--line-2);background:var(--bg);
+  color:var(--ink);font-family:inherit;font-size:15px;line-height:1.4;-webkit-appearance:none;appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+  background-position:calc(100% - 18px) 52%,calc(100% - 13px) 52%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:36px}
+.field textarea{min-height:92px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--cyan);outline-offset:1px;border-color:transparent}
+.field .err{display:none;margin-top:5px;font-size:12px;color:#D32029;font-weight:700}
+.field.bad input,.field.bad select{border-color:#D32029}
+.field.bad .err{display:block}
+.form .submit{width:100%;margin-top:4px}
+.form .fine{margin:11px 0 0;font-size:11.5px;color:var(--muted);line-height:1.55}
+
+.receipt{display:none;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.receipt.on{display:block}
+.receipt .tick{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--cyan-soft);
+  color:var(--cyan-ink);font-size:22px;font-weight:800;margin-bottom:10px}
+.receipt h3{margin:0;font-size:18px;letter-spacing:-.02em}
+.receipt p{margin:6px 0 0;font-size:13.5px;color:var(--muted)}
+.receipt dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:14px 0 0;padding:13px;border-radius:12px;
+  background:var(--surface-2);font-size:13px}
+.receipt dt{color:var(--muted);font-weight:600}
+.receipt dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.receipt .no{font-family:"Barlow Condensed",Pretendard,sans-serif;letter-spacing:.06em}
+.receipt .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.receipt .acts .btn{flex:1 1 140px;min-height:46px;font-size:14px}
+.prompt{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:13px;font-weight:700;
+  color:var(--cyan-ink);text-decoration:underline;text-underline-offset:3px;background:none;border:0;padding:0;cursor:pointer;font-family:inherit}
+
+/* footer */
+.foot{margin-top:40px;padding:24px 0 30px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;line-height:1.7}
+.foot b{color:var(--ink);font-size:13px}
+.foot .num{color:var(--ink-2);font-weight:700;letter-spacing:.02em}
+
+/* fixed CTA */
+.ctabar{position:fixed;left:0;right:0;bottom:0;z-index:60;border-top:1px solid var(--line);
+  background:var(--surface);
+  background:color-mix(in srgb, var(--surface) 92%, transparent);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  box-shadow:0 -10px 26px -22px rgba(0,0,0,.55)}
+.ctabar .inner{max-width:1080px;margin:0 auto;display:flex;gap:8px}
+.ctabar a,.ctabar button{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:50px;border-radius:13px;font-family:inherit;font-size:14px;font-weight:800;letter-spacing:-.02em;
+  text-decoration:none;border:1px solid transparent;cursor:pointer}
+.ctabar .call{background:var(--cyan);color:#fff;flex-direction:column;gap:0;line-height:1.15}
+.ctabar .call .l1{font-size:12.5px;font-weight:700;opacity:.92}
+.ctabar .call .num{font-size:15.5px;font-weight:700;letter-spacing:.04em}
+.ctabar .quote{background:var(--surface-2);color:var(--ink);border-color:var(--line-2);font-size:13.5px}
+.ctabar .call .num{font-size:15px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:90;display:none;background:rgba(4,10,20,.94);padding:14px;
+  align-items:flex-start;justify-content:center;overflow:auto}
+.lb.on{display:flex}
+.lb img{max-width:100%;height:auto;border-radius:12px;margin:auto}
+.lb .x{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;width:42px;height:42px;border-radius:50%;
+  border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.45);color:#fff;font-size:18px;cursor:pointer}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(10px);transition:opacity .5s ease, transform .5s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+@media (max-width:379px){.brand small{display:none}.hero-cta{grid-template-columns:1fr}.ctabar .quote{font-size:12.5px}}
+
+/* ---------- wide ---------- */
+@media (min-width:760px){
+  .hero{padding:44px 0 52px}
+  .hero-cta{grid-template-columns:auto auto;justify-content:start}
+  .hero-cta .btn{padding:0 30px}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .stat b{font-size:34px}
+  .story{padding:18px 20px}
+  .gal{grid-template-columns:repeat(4,1fr)}
+  .split{grid-template-columns:.9fr 1.1fr;align-items:start}
+  .vgrid{grid-template-columns:1fr 1fr}
+  .vgrid.three{grid-template-columns:1fr 1fr 1fr}
+  .panel .split{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+  .certs{grid-template-columns:repeat(3,1fr)}
+  .contact{grid-template-columns:.85fr 1.15fr;align-items:start}
+  .prod{padding:26px}
+  .prod.side{display:grid;grid-template-columns:1.02fr .98fr;gap:24px;align-items:start}
+  .prod.side .prod-left{position:sticky;top:70px}
+  .gal-hint{font-size:12px}
+  .ctabar .inner{max-width:560px}
+  .gal{grid-template-columns:repeat(4,1fr)}
+}
+@media (min-width:1000px){
+  .vgrid.three{grid-template-columns:1fr 1fr 1fr}
+  h1{font-size:44px}
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand"><em>SPi</em> VIRUS ZERO <small>전국총판</small></div>
+    <div class="spacer"></div>
+    <a class="topcall" href="tel:01063614994">📞 <span class="num">010-6361-4994</span></a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="rings" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <div class="pills">
+      <span class="pill">미국 EPA 제조업체 등록</span>
+      <span class="pill">CARB 등록 · 오존 미검출</span>
+      <span class="pill">특허 3건</span>
+    </div>
+
+    <h1>필터로 빨아들이지 않습니다.<br><span class="hl">공간 전체를 30초 만에</span> 제균합니다.</h1>
+    <p class="lead">무필터 방사형 이온(SPi) 방식. 30평형 벽걸이 <b>SP-KRV10</b>과 한 손에 드는 <b>SP-PA4</b>. 전국총판이 직접 상담하고 설치합니다.</p>
+
+    <div class="player">
+      <div class="tagline">
+        <span class="tag"><span class="dot"></span>무편집 원본</span>
+        <span class="tag">98초</span>
+      </div>
+      <video src="assets/smoke-test.mp4" poster="assets/smoke-poster.jpg" controls playsinline preload="metadata"></video>
+    </div>
+
+    <div class="story">
+      <b>10년 만에 직접 입에 문 담배연기</b>
+      <p>팬도, 대류도 없이. 아크릴 박스 안에 담배연기를 채우고, 그 공간에 SPi를 켜 두었습니다. 연기가 사라지기까지 30초. 컷 편집 없이 처음부터 끝까지 찍은 그대로입니다. 그동안 기기는 아무것도 빨아들이지 않았습니다.</p>
+      <span class="src">원본 98초 · 촬영·편집 없음</span>
+    </div>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#products">제품·가격 보기</a>
+      <a class="btn btn-ghost" href="#contact">무료 상담·리스 문의</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>30<small>평</small></b><span>99㎡ · 벽걸이 커버 면적</span></div>
+      <div class="stat"><b>99.9<small>%</small></b><span>공기 중 유해 바이러스 제균</span></div>
+      <div class="stat"><b>-0.019<small>ppm</small></b><span>오존 24시간 평균 · 미검출</span></div>
+      <div class="stat"><b>3<small>건</small></b><span>국내 특허 · 수의계약 요건</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 2. 타깃 ===== -->
+<section class="sec" id="where">
+  <div class="wrap">
+    <span class="kicker">Where it works</span>
+    <h2>어디에 두시겠습니까</h2>
+    <p class="sub">같은 공기라도 필요한 이유는 다릅니다. 현장에서 가장 많이 받는 질문부터 정리했습니다.</p>
+
+    <div class="tabs" role="tablist" aria-label="사용 현장 선택">
+      <button class="tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true">학원·교실</button>
+      <button class="tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false">병원·관공서·시설</button>
+      <button class="tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false">가정·차량</button>
+    </div>
+
+    <!-- panel 1 -->
+    <div class="panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1">
+      <p class="note"><strong>감기·코로나 걸린 아이들과 한 공간에 남아야 하는 선생님</strong>, 그리고 시험을 앞둔 수험생을 위한 방역막. 창문을 열 수 없는 수업 시간, 30명의 호흡이 모이는 교실입니다.</p>
+      <div class="vgrid three">
+        <div class="vcard">
+          <video src="assets/promo-teacher-msg.mp4" poster="assets/poster-teacher-msg.jpg" controls playsinline preload="none"></video>
+          <div class="vcap"><b>문을 닫은 수업 시간, 공기는 그대로</b><span>11평 교실에서 하루에도 몇 번씩 바뀌는 공기. 환기로 해결되지 않는 시간을 위한 선택.</span></div>
+        </div>
+        <div class="vcard">
+          <video src="assets/promo-teacher-cold.mp4" poster="assets/poster-teacher-cold.jpg" controls playsinline preload="none"></video>
+          <div class="vcap"><b>잔소리 300번, 목은 쉬어도</b><span>교탁 위에 놓는 작은 조교. 숙제는 안 해와도 감기는 꼭 챙겨 오는 아이들 옆에.</span></div>
+        </div>
+        <div class="vcard vert">
+          <video src="assets/promo-gallery.mp4" poster="assets/poster-gallery.jpg" controls playsinline preload="none"></video>
+          <div class="vcap"><b>“이 작품, 얼마예요?”</b><span>한 손에 260g. 미술·논술 학원 원장님 책상 위에서 실제로 쓰는 모습.</span></div>
+        </div>
+      </div>
+      <p class="note" style="margin-top:16px">벽걸이 <b>SP-KRV10</b> 한 대로 30평형 교실을 덮고, 개인 책상·교탁은 <b>SP-PA4</b>로 나눕니다. 학원은 보통 <b>교실 수 + 1대</b> 구성을 가장 많이 선택합니다.</p>
+    </div>
+
+    <!-- panel 2 -->
+    <div class="panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+      <p class="note"><strong>민원실, 진료실, 조리실, 강당.</strong> 사람이 계속 지나다니는 곳일수록 필터 하나보다 ‘구역’이 필요합니다. SPi는 작동 후 3~4초 안에 그 구역을 만듭니다.</p>
+      <div class="split">
+        <div class="vcard vert">
+          <video src="assets/scene-classroom.mp4" poster="assets/poster-classroom.jpg" controls playsinline preload="none"></video>
+          <div class="vcap"><b>사람이 머무는 공간</b><span>교실, 병실, 대기실. 앉아 있는 사람의 호흡 높이를 지키는 방사형 이온.</span></div>
+        </div>
+        <div>
+          <div class="b2g">
+            <h4>특허 수의계약으로 도입합니다</h4>
+            <dl>
+              <dt>조달청 물품식별번호</dt>
+              <dd><span class="num-id">벽걸이 24868293</span> · <span class="num-id">포터블 24879371</span></dd>
+              <dt>물품분류번호</dt>
+              <dd><span class="num-id">40161699</span> 공기살균기</dd>
+              <dt>계약 근거</dt>
+              <dd>지방자치단체 계약법 시행령 제25조 4항(특허·대체품 없음) / 5항(2천만원 이하)</dd>
+              <dt>렌탈</dt>
+              <dd>월 99,900원 · 36/48개월 의무사용 후 소유권 이전</dd>
+            </dl>
+            <p class="price-note">나라장터에서 위 번호로 검색하시면 제품을 확인할 수 있습니다.</p>
+          </div>
+          <p class="price-note" style="margin-top:14px">주요 납품·시공</p>
+          <div class="chips">
+            <span class="chip">대구의료원</span>
+            <span class="chip">대구 북구청 1~6차</span>
+            <span class="chip">서울 서대문구청 4차</span>
+            <span class="chip">서울 도봉구청·중랑구청</span>
+            <span class="chip">부산 국회도서관</span>
+            <span class="chip">평택시청</span>
+            <span class="chip">광주 남구청</span>
+            <span class="chip">학교 조리실(부산·익산·남원)</span>
+            <span class="chip">현대·기아차 양재동 본사(공조 모듈)</span>
+            <span class="chip">현대산업개발 의왕 스마트시티(ERV 전체)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- panel 3 -->
+    <div class="panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+      <p class="note"><strong>아이 방, 차량 컵홀더, 개인 책상.</strong> 필터를 갈지 않고 꽂아 두기만 하면 됩니다. USB·220V·12V 겸용, 최대 4W.</p>
+      <div class="gal">
+        <button class="shot" data-full="assets/port-car.jpg"><img loading="lazy" decoding="async" src="assets/port-car.jpg" alt="차량 컵홀더에 거치한 포터블 SP-PA4"></button>
+        <button class="shot" data-full="assets/port-use.jpg"><img loading="lazy" decoding="async" src="assets/port-use.jpg" alt="책상·침대·창가 등 실내 사용 장면"></button>
+        <button class="shot" data-full="assets/port-hero.jpg"><img loading="lazy" decoding="async" src="assets/port-hero.jpg" alt="거실에서 사용하는 포터블 SP-PA4"></button>
+        <button class="shot" data-full="assets/port-usb.jpg"><img loading="lazy" decoding="async" src="assets/port-usb.jpg" alt="USB 타입과 보조배터리 연결"></button>
+      </div>
+      <p class="gal-hint">사진을 누르면 크게 볼 수 있습니다.</p>
+      <div class="chips" style="margin-top:14px">
+        <span class="chip">차량 컵홀더 거치</span>
+        <span class="chip">12V 차량 전원</span>
+        <span class="chip">보조배터리 USB</span>
+        <span class="chip">아기방·침실</span>
+        <span class="chip">개인 책상·교탁</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 원리 ===== -->
+<section class="sec" id="how">
+  <div class="wrap">
+    <span class="kicker">How it works</span>
+    <h2>필터가 아니라, 반응입니다</h2>
+    <div class="split">
+      <div class="vcard">
+        <video src="assets/ion-mechanism.mp4" poster="assets/poster-ion.jpg" controls playsinline preload="none"></video>
+        <div class="vcap"><b>이온이 만드는 구역</b><span>바이러스·세균·미세먼지가 지나가는 공간 자체를 정화 구역으로 바꿉니다.</span></div>
+      </div>
+      <div>
+        <p class="note">SPi는 <b>HOO⁻(하이드로페록실 라디칼)</b>과 <b>H(활성수소)</b>를 만드는 반응형 이온화 방식입니다. 공기를 기기 안 필터로 통과시키는 대신, 공간에 이온존(Ion Zone)을 만들어 그 안에서 유해물질을 분해합니다.</p>
+        <p class="note">필터가 없으니 교체 비용도, 관리 부담도 없습니다. 벽에 걸면 벽이, 책상에 두면 책상 주변이 방역 구역이 됩니다.</p>
+        <div class="stats lite">
+          <div class="stat"><b>3~4<small>초</small></b><span>작동 후 이온존 형성</span></div>
+          <div class="stat"><b>300<small>만+</small></b><span>Bay당 이온 지속 방사</span></div>
+          <div class="stat"><b>0<small>원</small></b><span>필터 교체 비용</span></div>
+          <div class="stat"><b>2.5<small>W</small></b><span>포터블 최소 소비전력</span></div>
+        </div>
+        <button class="shot" data-full="assets/port-mech.jpg" style="aspect-ratio:16/9;margin-top:12px;border-radius:14px" aria-label="제균 원리 도해 큰 그림으로 보기">
+          <img loading="lazy" decoding="async" src="assets/port-mech.jpg" alt="활성수소와 산소이온이 HOO- 라디칼로 결합해 유해 바이러스를 분해하는 원리 도해" style="object-position:center top">
+        </button>
+        <p class="gal-hint">원리 도해 — 활성수소(H) + 산소이온(O₂⁻) → HOO⁻ 라디칼. 누르면 크게 볼 수 있습니다.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. 제품 ===== -->
+<section class="sec" id="products">
+  <div class="wrap">
+    <span class="kicker">Lineup</span>
+    <h2>두 가지로 충분합니다</h2>
+    <p class="sub">30평형 공간은 벽걸이로, 사람 한 명의 공간은 포터블로. 가격은 부가세 포함 기준입니다.</p>
+
+    <!-- wall -->
+    <article class="prod side">
+      <div class="prod-left">
+        <div class="prod-head">
+          <div>
+            <span class="model">SP-KRV10</span>
+            <h3>벽걸이형<br>공간 전체를 덮는 기본</h3>
+          </div>
+          <span class="badge">30평형</span>
+        </div>
+        <div class="price-box">
+          <div class="price-row">
+            <span class="lbl">정상 소비자가</span>
+            <span class="price num">3,300,000<em>원</em></span>
+          </div>
+          <div class="price-row"><span class="vat">VAT 포함 · 설치비 포함</span></div>
+          <div class="lease"><span>리스</span><b>월 <span class="num">99,900</span>원</b><span>48개월 기준 · 만료 후 소유권 이전</span></div>
+          <p class="price-note">36개월 리스도 선택 가능합니다. 설치 현장 확인 후 견적을 확정합니다.</p>
+        </div>
+        <div class="gal">
+          <button class="shot" data-full="assets/wall-main.jpg"><img loading="lazy" decoding="async" src="assets/wall-main.jpg" alt="벽걸이형 SP-KRV10 정면과 후면"></button>
+          <button class="shot" data-full="assets/wall-space.jpg"><img loading="lazy" decoding="async" src="assets/wall-space.jpg" alt="거실·사무실 등 설치 공간 예시"></button>
+          <button class="shot" data-full="assets/wall-feature.jpg"><img loading="lazy" decoding="async" src="assets/wall-feature.jpg" alt="SP-KRV10 특징과 사용 모습"></button>
+          <button class="shot" data-full="assets/wall-components.jpg"><img loading="lazy" decoding="async" src="assets/wall-components.jpg" alt="SP-KRV10 구성품과 제품 사양"></button>
+        </div>
+        <p class="gal-hint">사진을 누르면 크게 볼 수 있습니다.</p>
+        <div class="prod-cta">
+          <a class="btn btn-solid" href="tel:01063614994">구매 상담</a>
+          <a class="btn btn-line" href="#contact">리스·견적 신청</a>
+        </div>
+      </div>
+      <div class="prod-right">
+        <table class="spec">
+          <caption>SPECIFICATION</caption>
+          <tbody>
+            <tr><th>제균 면적</th><td>30평형 (99㎡)</td></tr>
+            <tr><th>방식</th><td>평면전극 플라즈마 · SPi 방사형 이온</td></tr>
+            <tr><th>소비전력</th><td>16W</td></tr>
+            <tr><th>소음</th><td>42dB(A)</td></tr>
+            <tr><th>오존</th><td>0.019ppb 이하</td></tr>
+            <tr><th>크기</th><td>400 × 400 × 75mm</td></tr>
+            <tr><th>구성품</th><td>본체, 리모컨, 어댑터, 청소용 솔, 브라켓, 나사·칼블럭, 사용설명서</td></tr>
+            <tr><th>적용 기술</th><td>Samsung Super Plasma Ion Device</td></tr>
+            <tr><th>인증</th><td>KC · ETL · EPA · CARB</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <!-- portable -->
+    <article class="prod side">
+      <div class="prod-left">
+        <div class="prod-head">
+          <div>
+            <span class="model">SP-PA4</span>
+            <h3>포터블<br>한 사람의 공간을 지키는</h3>
+          </div>
+          <span class="badge">260g · USB</span>
+        </div>
+        <div class="price-box">
+          <div class="price-row">
+            <span class="lbl">정상 소비자가</span>
+            <span class="price num">330,000<em>원</em></span>
+          </div>
+          <div class="price-row"><span class="vat">VAT 포함</span></div>
+          <div class="lease"><span>단체·대량·B2G 도입은 별도 상담</span></div>
+          <p class="price-note">개인 공간 · 교탁 · 차량 컵홀더 · 아기방. 여러 대가 필요한 곳은 수량에 맞춰 견적드립니다.</p>
+        </div>
+        <div class="gal">
+          <button class="shot" data-full="assets/port-main.jpg"><img loading="lazy" decoding="async" src="assets/port-main.jpg" alt="포터블 SP-PA4 세 대"></button>
+          <button class="shot" data-full="assets/port-usb.jpg"><img loading="lazy" decoding="async" src="assets/port-usb.jpg" alt="USB 타입과 차량·휴대용 사용"></button>
+          <button class="shot" data-full="assets/port-car.jpg"><img loading="lazy" decoding="async" src="assets/port-car.jpg" alt="차량 컵홀더 거치"></button>
+          <button class="shot" data-full="assets/port-use.jpg"><img loading="lazy" decoding="async" src="assets/port-use.jpg" alt="실내 사용 장면"></button>
+        </div>
+        <p class="gal-hint">사진을 누르면 크게 볼 수 있습니다.</p>
+        <div class="prod-cta">
+          <a class="btn btn-solid" href="tel:01063614994">구매 상담</a>
+          <a class="btn btn-line" href="#contact">단체·대량 견적</a>
+        </div>
+      </div>
+      <div class="prod-right">
+        <table class="spec">
+          <caption>SPECIFICATION</caption>
+          <tbody>
+            <tr><th>모델</th><td>SP-PA4W (화이트)</td></tr>
+            <tr><th>크기</th><td>63.4 × 159mm · 약 260g</td></tr>
+            <tr><th>소비전력</th><td>강 4W / 약 2.5W · 초절전</td></tr>
+            <tr><th>전원</th><td>USB · 가정용 AC220V · 차량용 DC12V</td></tr>
+            <tr><th>구성</th><td>Pre-filter, Display, 저소음</td></tr>
+            <tr><th>거치</th><td>컵홀더 · 책상 · 벽면 어디든</td></tr>
+            <tr><th>인증</th><td>KC R-R-HnY-SP-PA4 · ETL · EPA · CARB</td></tr>
+          </tbody>
+        </table>
+        <div class="gal" style="grid-template-columns:1fr 1fr">
+          <button class="shot" data-full="assets/port-99.jpg" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="assets/port-99.jpg" alt="99.9% 제균 인포그래픽"></button>
+          <button class="shot" data-full="assets/port-ozone.jpg" style="aspect-ratio:4/5"><img loading="lazy" decoding="async" src="assets/port-ozone.jpg" alt="오존 미검출 시험 결과"></button>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 4. 인증 ===== -->
+<section class="sec" id="proof">
+  <div class="wrap">
+    <span class="kicker">Proof</span>
+    <h2>숫자로 남은 것</h2>
+    <p class="sub">제조사 시험성적서에 기재된 값입니다. 항목별 시험기관과 조건이 다르므로, 계약·설치 전에 원문을 함께 확인해 드립니다.</p>
+
+    <div class="certs">
+      <div class="cert"><b>99.7<small>%</small></b><span>인플루엔자 A형 바이러스 제거</span></div>
+      <div class="cert"><b>99.6<small>%</small></b><span>코로나(SARS) 바이러스 제거</span></div>
+      <div class="cert"><b>99.99<small>%</small></b><span>MRSA(메티실린내성 황색포도상구균)</span></div>
+      <div class="cert"><b>99.9<small>%</small></b><span>신종플루(H1N1) 바이러스 제거</span></div>
+      <div class="cert"><b>-0.019<small>ppm</small></b><span>오존 24시간 평균 · 미검출 의미</span></div>
+      <div class="cert"><b>무독성</b><span>인체 무독성 시험 완료</span></div>
+    </div>
+
+    <div class="logos">
+      <div class="logo-row">
+        <span class="logo">미국 EPA 제조업체 등록<i>No. 99665-KOR-1</i></span>
+        <span class="logo">캘리포니아 CARB<i>G-11-072</i></span>
+        <span class="logo">ETL 국제전기안전<i>5019574</i></span>
+      </div>
+      <div class="logo-row">
+        <span class="logo">KC 인증<i>MSIP-REM-HnY-SP-KRV10</i></span>
+        <span class="logo">KC 인증<i>R-R-HnY-SP-PA4</i></span>
+        <span class="logo">직접생산증명<i>제2022-0577-00270호</i></span>
+      </div>
+    </div>
+
+    <div class="gal" style="margin-top:16px;grid-template-columns:1fr 1fr">
+      <button class="shot" data-full="assets/port-test.jpg" style="aspect-ratio:1/1"><img loading="lazy" decoding="async" src="assets/port-test.jpg" alt="바이러스 제거 시험 결과표"></button>
+      <button class="shot" data-full="assets/port-global.jpg" style="aspect-ratio:1/1"><img loading="lazy" decoding="async" src="assets/port-global.jpg" alt="세계 20여 개국 인증 현황"></button>
+      <button class="shot" data-full="assets/cert-grid.jpg" style="aspect-ratio:1/1"><img loading="lazy" decoding="async" src="assets/cert-grid.jpg" alt="특허증과 시험성적서 모음"></button>
+      <button class="shot" data-full="assets/port-spec.jpg" style="aspect-ratio:1/1"><img loading="lazy" decoding="async" src="assets/port-spec.jpg" alt="포터블 SP-PA4W 제품 사양서"></button>
+    </div>
+    <p class="gal-hint">인증서 원본과 시험성적서 전체는 상담 시 보내 드립니다.</p>
+  </div>
+</section>
+
+<!-- ===== 5. 상담 ===== -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <span class="kicker">Contact</span>
+    <h2>견적·리스·B2G, 3분이면 접수됩니다</h2>
+    <p class="sub">전화가 가장 빠릅니다. 아래에 남겨 두시면 전국총판이 직접 연락드리고, 현장에 맞는 구성과 금액을 확정해 드립니다.</p>
+
+    <div class="contact">
+      <a class="callcard" href="tel:01063614994">
+        <span class="ic">📞</span>
+        <span class="txt"><span>전국총판 담당 오승택</span><b>010-6361-4994</b></span>
+      </a>
+
+      <form class="form" id="inq" novalidate>
+        <h3>무료 상담 신청</h3>
+        <p class="hint">* 표시는 필수입니다.</p>
+
+        <div class="field">
+          <label for="f-name">성함 / 기관명 <i>*</i></label>
+          <input id="f-name" name="name" type="text" autocomplete="organization" placeholder="예: 김OO / OO학원">
+          <span class="err">성함 또는 기관명을 적어 주세요.</span>
+        </div>
+
+        <div class="field">
+          <label for="f-phone">연락처 <i>*</i></label>
+          <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000">
+          <span class="err">연락처를 숫자로 9자리 이상 적어 주세요.</span>
+        </div>
+
+        <div class="field">
+          <label for="f-type">관심 구분</label>
+          <select id="f-type" name="type">
+            <option value="벽걸이형 구매 (SP-KRV10)">벽걸이형 구매 (SP-KRV10)</option>
+            <option value="벽걸이형 리스 (월 99,900원)">벽걸이형 리스 (월 99,900원)</option>
+            <option value="포터블 구매·단체 (SP-PA4)">포터블 구매·단체 (SP-PA4)</option>
+            <option value="B2G 특허수의계약">B2G 특허수의계약</option>
+            <option value="아직 정하지 못함 (상담 먼저)">아직 정하지 못함 (상담 먼저)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="f-memo">공간 / 문의사항</label>
+          <textarea id="f-memo" name="memo" placeholder="예: 학원 교실 4개(각 8평), 9월 개강 전 설치 희망"></textarea>
+        </div>
+
+        <button class="btn btn-primary submit" type="submit">무료 상담 신청</button>
+        <p class="fine">접수 내용은 이 화면(앱)에 저장되며, 총판이 확인합니다. 급하시면 위 전화번호로 바로 연락 주세요.</p>
+      </form>
+
+      <div class="receipt" id="receipt" aria-live="polite">
+        <div class="tick">✓</div>
+        <h3>접수되었습니다</h3>
+        <p>확인 후 연락드리겠습니다. 급하시면 아래 버튼으로 바로 전화 주세요.</p>
+        <dl id="receipt-body"></dl>
+        <div class="acts">
+          <a class="btn btn-primary" href="tel:01063614994">📞 전화 연결</a>
+          <button class="btn btn-line" type="button" id="again">새로 접수</button>
+        </div>
+        <a class="prompt" href="prompt:SPi 랜딩페이지에서 상담 신청이 들어왔는지 확인해서 정리해줘.">피키에게 이 접수 확인 요청하기 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <b>SPi VIRUS ZERO 전국총판</b><br>
+    담당자 오승택 · <span class="num">010-6361-4994</span><br>
+    제조 (주)에이치앤와이텍 · (주)바이러스제로<br>
+    <span style="opacity:.8">본 페이지는 총판 홍보용입니다. 제품 사양·가격·인증 표기는 제조사 자료 기준이며, 사양은 개선을 위해 변경될 수 있습니다. 계약 전 최신 시험성적서와 견적서를 확인하세요.</span>
+  </div>
+</footer>
+
+<!-- fixed CTA -->
+<div class="ctabar">
+  <div class="inner">
+    <a class="call" href="tel:01063614994"><span class="l1">📞 전화 상담</span><span class="num">010-6361-4994</span></a>
+    <button class="quote" type="button" id="cta-quote">📝 무료 견적/리스</button>
+  </div>
+</div>
+
+<!-- lightbox -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="이미지 확대">
+  <button class="x" id="lb-close" aria-label="닫기">✕</button>
+  <img loading="lazy" decoding="async" id="lb-img" alt="">
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- tabs ---- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      tabs.forEach(function(x){ x.setAttribute('aria-selected', x === t ? 'true' : 'false'); });
+      panels.forEach(function(p){
+        var on = p.id === t.getAttribute('aria-controls');
+        p.hidden = !on;
+      });
+      panels.forEach(function(p){ if(!p.hidden) p.classList.add('in'); });
+    });
+  });
+
+  /* ---- download posters of hidden panels? keep light: nothing ---- */
+
+  /* ---- only one video at a time ---- */
+  var vids = Array.prototype.slice.call(document.querySelectorAll('video'));
+  vids.forEach(function(v){
+    v.addEventListener('play', function(){
+      vids.forEach(function(o){ if(o !== v && !o.paused) o.pause(); });
+    });
+    /* touch: load the file only when the user starts it */
+    v.addEventListener('pointerdown', function(){
+      if (v.getAttribute('preload') === 'none') { v.setAttribute('preload','auto'); }
+    }, {once:true});
+  });
+
+  /* ---- lightbox ---- */
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  function openLb(src, alt){
+    lbImg.src = src; lbImg.alt = alt || '';
+    lb.classList.add('on');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLb(){
+    lb.classList.remove('on'); lbImg.removeAttribute('src');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.shot').forEach(function(b){
+    b.addEventListener('click', function(){
+      var img = b.querySelector('img');
+      openLb(b.getAttribute('data-full'), img ? img.alt : '');
+    });
+  });
+  document.getElementById('lb-close').addEventListener('click', closeLb);
+  lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLb(); });
+
+  /* ---- quote button ---- */
+  document.getElementById('cta-quote').addEventListener('click', function(){
+    document.getElementById('contact').scrollIntoView({behavior:'smooth', block:'start'});
+    setTimeout(function(){ document.getElementById('f-name').focus({preventScroll:true}); }, 420);
+  });
+
+  /* ---- form ---- */
+  var form = document.getElementById('inq');
+  var receipt = document.getElementById('receipt');
+  var body = document.getElementById('receipt-body');
+
+  function fieldOf(el){ return el.closest('.field'); }
+  function setBad(el, bad){ fieldOf(el).classList.toggle('bad', bad); }
+
+  function digits(s){ return (s || '').replace(/[^0-9]/g, ''); }
+
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+
+  var elName = document.getElementById('f-name');
+  var elPhone = document.getElementById('f-phone');
+  var elType = document.getElementById('f-type');
+  var elMemo = document.getElementById('f-memo');
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = elName.value.trim();
+    var phone = elPhone.value.trim();
+    var type = elType.value;
+    var memo = elMemo.value.trim();
+
+    var bad = false;
+    if (name.length < 1) { setBad(elName, true); bad = true; } else { setBad(elName, false); }
+    if (digits(phone).length < 9) { setBad(elPhone, true); bad = true; } else { setBad(elPhone, false); }
+    if (bad) {
+      var firstBad = form.querySelector('.field.bad input');
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    var d = new Date();
+    var id = 'SPI-' + String(d.getFullYear()).slice(2) + pad(d.getMonth()+1) + pad(d.getDate()) + '-' +
+             pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds());
+    var data = { id: id, name: name, phone: phone, type: type, memo: memo, at: d.toISOString() };
+
+    /* one key per inquiry: values are saved key by key */
+    try {
+      localStorage.setItem('spi_inquiry_' + id, JSON.stringify(data));
+      localStorage.setItem('spi_inquiry_last', id);
+    } catch (err) { /* 저장 공간이 없어도 접수 카드는 보여 준다 */ }
+
+    body.innerHTML = '';
+    [['접수번호', id, 'no'], ['성함/기관', name], ['연락처', phone],
+     ['관심 구분', type], ['문의', memo || '—']].forEach(function(row){
+      var dt = document.createElement('dt'); dt.textContent = row[0];
+      var dd = document.createElement('dd'); dd.textContent = row[1];
+      if (row[2]) dd.className = row[2];
+      body.appendChild(dt); body.appendChild(dd);
+    });
+
+    form.style.display = 'none';
+    receipt.classList.add('on');
+    receipt.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+
+  document.getElementById('again').addEventListener('click', function(){
+    receipt.classList.remove('on');
+    form.style.display = '';
+    form.reset();
+    elName.focus();
+    setBad(elName, false); setBad(elPhone, false);
+  });
+
+  /* ---- reveal ---- */
+  var rvs = Array.prototype.slice.call(document.querySelectorAll('.sec, .prod'));
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {rootMargin:'0px 0px -8% 0px'});
+    rvs.forEach(function(el){ el.classList.add('rv'); io.observe(el); });
+    /* 안전장치: 관찰이 동작하지 않는 환경에서도 내용이 보이도록 */
+    setTimeout(function(){ rvs.forEach(function(el){ el.classList.add('in'); }); }, 1600);
+  }
+})();
+</script>
+</body>
+</html>
